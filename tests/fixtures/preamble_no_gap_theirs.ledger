@@ -1,0 +1,8 @@
+; Comment line 1
+; Comment line 2
+2025-01-01 Transaction A
+    Assets:Bank                                €100.00
+    Income:Salary
+2025-01-03 Transaction C (theirs)
+    Expenses:Shopping                           €30.00
+    Assets:Bank

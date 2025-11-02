@@ -1,0 +1,32 @@
+; Regular comment in preamble
+* Expenses Section
+** 2025
+
+2025-01-01 open Assets:Current
+2025-01-01 open Equity:Opening
+2025-01-01 open Expenses:Groceries
+2025-01-01 open Expenses:Dining
+
+2025-01-01 open Expenses:Transport
+
+2025-01-15 * "Opening Balance"
+  Assets:Current           1000.00 EUR
+  Equity:Opening
+
+Some freeform notes between transactions
+
+2025-02-01 * "Supermarket"
+  Expenses:Groceries         45.20 EUR
+  Assets:Current
+
+* Another section heading
+
+2025-02-10 * "Public Transport"
+  Expenses:Transport         25.00 EUR
+  Assets:Current
+
+*** New transaction added by ours
+
+2025-02-20 * "Restaurant"
+  Expenses:Dining            28.50 EUR
+  Assets:Current

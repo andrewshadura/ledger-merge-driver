@@ -1,0 +1,7 @@
+; Our comment
+account Assets:Current
+account Expenses:Dining
+
+2025-01-15 Test
+    Assets:Current                              €100.00
+    Equity:Opening

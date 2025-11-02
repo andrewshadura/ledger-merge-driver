@@ -1,0 +1,8 @@
+; Starting a new ledger
+
+2025/01/01 Initial Balance
+    Assets:Checking                            €1000.00
+    Equity:Opening
+2025-01-15 First Purchase
+    Expenses:Food                                €25.00
+    Assets:Checking

@@ -1,0 +1,12 @@
+2025-01-01 Transaction A
+    Assets:Bank                                €100.00
+    Income:Salary
+2025-01-02 Transaction B
+    Expenses:Food                               €20.00
+    Assets:Bank
+
+2025-01-03 Transaction C (ours)
+    Expenses:Transport                          €15.00
+    Assets:Bank
+
+

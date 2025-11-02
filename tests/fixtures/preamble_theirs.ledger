@@ -1,0 +1,10 @@
+; Base comment
+account Assets:Current
+
+2025-01-15 Test
+    Assets:Current                              €100.00
+    Equity:Opening
+
+2025-01-20 Grocery Shopping
+    Expenses:Groceries                           €65.30
+    Assets:Current

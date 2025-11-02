@@ -1,0 +1,12 @@
+; Initial ledger file
+
+account Assets:Current
+account Expenses:Groceries
+
+2025-01-15 Opening Balance
+    Assets:Current                             €1000.00
+    Equity:Opening
+
+2025-02-01 Supermarket
+    Expenses:Groceries                           €45.20
+    Assets:Current

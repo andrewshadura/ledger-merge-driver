@@ -1,0 +1,11 @@
+2025-03-15 Transaction A
+    Expenses:Food                                €10.00
+    Assets:Cash
+
+2025-03-15 Transaction B
+    Expenses:Transport                            €5.00
+    Assets:Cash
+
+2025-03-15 Transaction C (ours)
+    Expenses:Shopping                            €20.00
+    Assets:Cash

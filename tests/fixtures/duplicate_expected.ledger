@@ -1,0 +1,7 @@
+2025-01-01 Opening
+    Assets:Bank                                 €100.00
+    Equity:Opening
+
+2025-02-01 Duplicate Transaction
+    Expenses:Coffee                               €5.00
+    Assets:Bank

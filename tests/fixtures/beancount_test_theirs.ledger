@@ -1,0 +1,19 @@
+; Test beancount file for merge driver
+; This is a comment
+
+2025-01-01 open Assets:Current
+2025-01-01 open Equity:Opening
+2025-01-01 open Expenses:Groceries
+2025-01-01 open Expenses:Transport
+
+2025-01-15 * "Opening Balance"
+  Assets:Current           1000.00 EUR
+  Equity:Opening
+
+2025-02-01 * "Supermarket"
+  Expenses:Groceries         45.20 EUR
+  Assets:Current
+
+2025-02-10 * "Public Transport"
+  Expenses:Transport         25.00 EUR
+  Assets:Current

@@ -1,0 +1,5 @@
+; Ledger configuration
+; Just account definitions
+
+account Assets:Bank
+account Expenses:General

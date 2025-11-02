@@ -1,0 +1,24 @@
+; Preamble comment
+
+2025-01-15 First transaction
+    Assets:Cash                                 €100.00
+    Equity:Opening
+
+; Comment between transactions
+; Another line of comment
+
+2025-02-01 Second transaction
+    Expenses:Food                                €50.00
+    Assets:Cash
+
+; Comment before new transaction (theirs)
+
+2025/02/15 New transaction (theirs)
+    Expenses:Transport                           €25.00
+    Assets:Cash
+
+; Comment before new transaction (ours)
+
+2025-03-01 New transaction (ours)
+    Expenses:Shopping                            €30.00
+    Assets:Cash

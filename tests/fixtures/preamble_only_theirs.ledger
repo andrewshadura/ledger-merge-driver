@@ -1,0 +1,6 @@
+; Ledger configuration
+; Added more accounts
+
+account Assets:Bank
+account Expenses:General
+account Assets:Savings

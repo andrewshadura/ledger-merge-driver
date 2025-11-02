@@ -1,0 +1,11 @@
+2025-01-01 Transaction A (common)
+    Assets:Bank                                €100.00
+    Income:Salary
+
+2025-01-02 Transaction B (deleted in ours)
+    Expenses:Food                               €20.00
+    Assets:Bank
+
+2025-01-05 Transaction E (new in theirs)
+    Expenses:Shopping                           €50.00
+    Assets:Bank
